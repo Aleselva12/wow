@@ -43,6 +43,8 @@ def render(doc: dict) -> str:
             notes.append("elite")
         if q.get("faction"):
             notes.append(q["faction"])
+        if q.get("hub"):
+            notes.append(f"zona: {q['hub']}")
         if q.get("giver"):
             notes.append(f"da {q['giver']}")
         if q.get("notes"):

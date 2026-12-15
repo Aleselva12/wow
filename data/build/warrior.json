@@ -1,0 +1,24 @@
+{
+  "class": "Warrior",
+  "source": "Timesaver (WoW Forever Warrior Talent Calculator), build leveling da Maxroll, aggiornate il 2026-10-31",
+  "source_url": "https://timesaver.gg/tools/wow-forever/talent-calculator/warrior",
+  "status": "preset leveling, non verificato in gioco",
+  "status_note": "Punti per albero in ordine Arms / Fury / Protection. Ogni build somma 51 punti. Le fonti non riportano i livelli di livello 60 per tutte le build.",
+  "builds": [
+    {
+      "name": "Arms leveling",
+      "points": {"Arms": 31, "Fury": 20, "Protection": 0},
+      "order_start": ["10 Improved Rend", "11 Improved Rend", "12 Improved Rend", "13 Deflection", "14 Deflection"]
+    },
+    {
+      "name": "Fury leveling",
+      "points": {"Arms": 17, "Fury": 34, "Protection": 0},
+      "order_start": ["10 Cruelty", "11 Cruelty", "12 Cruelty", "13 Cruelty", "14 Cruelty", "15 Unbridled Wrath", "16 Unbridled Wrath"]
+    },
+    {
+      "name": "Protection leveling",
+      "points": {"Arms": 10, "Fury": 10, "Protection": 31},
+      "order_start": ["10 Shield Specialization", "11 Shield Specialization", "12 Shield Specialization"]
+    }
+  ]
+}
