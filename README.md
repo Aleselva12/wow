@@ -25,5 +25,5 @@ Il campo `level` è il livello della quest. Per le quest del dungeon Armory, la 
 
 ## Talenti e build
 
-- `data/talenti/capstone-classi.json`: capstone a 31 punti dei tre alberi di ogni classe. Parziale: i talenti completi non sono ancora estratti.
+- `data/talenti/classi.csv`: tutti i talenti delle nove classi (467 in 27 alberi), con ranghi e requisiti dalla fonte. Generato in `checklist/talenti/` da `scripts/generate_talenti.py`.
 - `data/build/warrior.json`: build di leveling del Warrior, con punti per albero. Preset da fonti esterne, non verificati in gioco.
