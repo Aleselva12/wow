@@ -1,0 +1,400 @@
+{
+  "zone": "Desolace",
+  "level_range": [
+    30,
+    40
+  ],
+  "source": "Metaforge, database WoW Forever, filtro zona Desolace (pagine 1 e 2)",
+  "source_url": "https://metaforge.app/wow-forever/database/quests?sub=Desolace",
+  "status": "lista da filtro, dettagli parziali",
+  "status_note": "Lista da database Forever (Metaforge), pagine 1 e 2 complete. Righe segnaposto escluse. Punti di ritrovo dalla guida Classic del wiki (hub indicato per 32 quest). Consegnatari e prerequisiti non indicati dalla fonte.",
+  "quests": [
+    {
+      "name": "A Conqueror's Crown",
+      "level": 40,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "A New Need for Shadow Protection",
+      "level": 35,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Assault on the Kolkar",
+      "level": 32,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Big, No, MASSIVE Iron Axes",
+      "level": 35,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Bodyguard for Hire",
+      "level": 35,
+      "requires": 30,
+      "elite": false,
+      "hub": "Goblin Escort (partenza a nord di Kolkar Village)"
+    },
+    {
+      "name": "Bone Collector",
+      "level": 39,
+      "requires": 33,
+      "elite": false,
+      "hub": "Kodo Graveyard"
+    },
+    {
+      "name": "Book of the Ancients",
+      "level": 38,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ethel Rethor"
+    },
+    {
+      "name": "Broken Tears",
+      "level": 33,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Brother Anton",
+      "level": 39,
+      "requires": 34,
+      "elite": false
+    },
+    {
+      "name": "Brutal Politics",
+      "level": 35,
+      "requires": 30,
+      "elite": false,
+      "hub": "Nijel's Point"
+    },
+    {
+      "name": "Buying Friendship: Gelkis",
+      "level": 45,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Buying Friendship: Magram",
+      "level": 45,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Carved Centaur Totems",
+      "level": 40,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Catch of the Day",
+      "level": 37,
+      "requires": 32,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Centaur Bounty",
+      "level": 31,
+      "requires": 30,
+      "elite": false,
+      "hub": "Nijel's Point (Alleanza) / Ghost Walker Post (Orda)"
+    },
+    {
+      "name": "Cherry for Your Thoughts?",
+      "level": 40,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Claim Rackmore's Treasure!",
+      "level": 36,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ethel Rethor"
+    },
+    {
+      "name": "Clam Bait",
+      "level": 35,
+      "requires": 31,
+      "elite": false,
+      "hub": "Shadowprey Village"
+    },
+    {
+      "name": "Down the Scarlet Path",
+      "level": 40,
+      "requires": 34,
+      "elite": false,
+      "hub": "Nijel's Point"
+    },
+    {
+      "name": "Fish in a Bucket",
+      "level": 25,
+      "requires": 25,
+      "elite": false
+    },
+    {
+      "name": "Gelkis Alliance",
+      "level": 33,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Get Me Out of Here!",
+      "level": 39,
+      "requires": 34,
+      "elite": false,
+      "hub": "Goblin Escort (partenza Valley of Spears)"
+    },
+    {
+      "name": "Ghost-o-plasm Round Up",
+      "level": 39,
+      "requires": 34,
+      "elite": false,
+      "hub": "Kodo Graveyard"
+    },
+    {
+      "name": "Gizelton Caravan",
+      "level": 38,
+      "requires": 32,
+      "elite": false,
+      "hub": "Goblin Escort (partenza Mannoroc Coven)"
+    },
+    {
+      "name": "Gizmo for Warug",
+      "level": 35,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Hand of Iruxos",
+      "level": 38,
+      "requires": 32,
+      "elite": false,
+      "hub": "Shadowprey Village"
+    },
+    {
+      "name": "Hate the Hatefury",
+      "level": 33,
+      "requires": 28,
+      "elite": false
+    },
+    {
+      "name": "Highway Robbery",
+      "level": 40,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Hunting in Stranglethorn",
+      "level": 31,
+      "requires": 28,
+      "elite": false,
+      "hub": "Shadowprey Village"
+    },
+    {
+      "name": "I Need a Tailor",
+      "level": 35,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Khan Dez'hepah",
+      "level": 35,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Khan Hratha",
+      "level": 42,
+      "requires": 30,
+      "elite": true,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Khan Jehn",
+      "level": 42,
+      "requires": 35,
+      "elite": false
+    },
+    {
+      "name": "Khan Jehn",
+      "level": 37,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Khan Shaka",
+      "level": 37,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Kodo Roundup",
+      "level": 34,
+      "requires": 30,
+      "elite": false,
+      "hub": "Kodo Graveyard"
+    },
+    {
+      "name": "Leather Technique",
+      "level": 35,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Magram Alliance",
+      "level": 33,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Mysterious Mysticism",
+      "level": 35,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "No Honor Among Thieves",
+      "level": 40,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Notes on Draenethyst",
+      "level": 40,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "On the Lam",
+      "level": 40,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Ongeku",
+      "level": 37,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Other Fish to Fry",
+      "level": 36,
+      "requires": 32,
+      "elite": false,
+      "hub": "Shadowprey Village"
+    },
+    {
+      "name": "Portals of the Legion",
+      "level": 38,
+      "requires": 32,
+      "elite": false,
+      "hub": "Shadowprey Village"
+    },
+    {
+      "name": "Raid on the Kolkar",
+      "level": 32,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Reagents for Reclaimers Inc.",
+      "level": 40,
+      "requires": 30,
+      "elite": false,
+      "hub": "Nijel's Point"
+    },
+    {
+      "name": "Regthar Deathgate",
+      "level": 32,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Return to Vahlarriel",
+      "level": 33,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Sceptre of Light",
+      "level": 33,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ethel Rethor"
+    },
+    {
+      "name": "Search for Tyranis",
+      "level": 33,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "Stealing Supplies",
+      "level": 35,
+      "requires": 30,
+      "elite": false,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "Strange Alliance",
+      "level": 35,
+      "requires": 30,
+      "elite": false,
+      "hub": "Nijel's Point"
+    },
+    {
+      "name": "The Corrupter",
+      "level": 40,
+      "requires": 25,
+      "elite": true,
+      "hub": "Ghost Walker Post"
+    },
+    {
+      "name": "The Karnitol Shipwreck",
+      "level": 39,
+      "requires": 30,
+      "elite": false,
+      "hub": "Nijel's Point"
+    },
+    {
+      "name": "The Kolkar of Desolace",
+      "level": 32,
+      "requires": 30,
+      "elite": false
+    },
+    {
+      "name": "The Testament of Rexxar",
+      "level": 60,
+      "requires": 55,
+      "elite": false
+    },
+    {
+      "name": "Vahlarriel's Search",
+      "level": 33,
+      "requires": 30,
+      "elite": false,
+      "hub": "Nijel's Point"
+    },
+    {
+      "name": "Vahlarriel's Vengeance",
+      "level": 33,
+      "requires": 30,
+      "elite": false
+    }
+  ],
+  "hub_source": "Guida Desolace del wiki (Classic, mantenuta per Forever): i punti di ritrovo sono quelli della guida; i consegnatari non sono indicati."
+}

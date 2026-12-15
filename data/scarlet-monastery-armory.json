@@ -1,0 +1,15 @@
+{
+  "zone": "Tirisfal Glades",
+  "dungeon": "Scarlet Monastery: Armory",
+  "dungeon_level_range": [36, 44],
+  "dungeon_level_note": "Range da guide Forever (Warcraft Tavern). Il wiki per Classic riporta 32–42.",
+  "source": "Icy Veins, guida quest Forever dell'ala Armory (aggiornata 10/11/2026)",
+  "source_url": "https://www.icy-veins.com/wow-forever/scarlet-monastery-armory-quests",
+  "status": "verificato da una fonte",
+  "status_note": "Tre quest in totale. Le quest richiedono di completare più ali di Scarlet Monastery; il boss dell'ala Armory è Herod.",
+  "quests": [
+    {"name": "Hearts of Zeal", "level": 30, "requires": 30, "faction": "Horde", "giver": "Master Apothecary Faranell, Undercity (48.6, 69.4)", "shareable": true, "notes": "Seguito di Going, Going, Guano! da Razorfen Kraul. Raccogliere 20 Heart of Zeal dai mob di Scarlet nelle quattro ali. Nessuna ricompensa equipaggiamento."},
+    {"name": "In the Name of the Light", "level": 34, "requires": 34, "faction": "Alliance", "giver": "Raleigh the Devout, Hillsbrad Foothills (51.4, 58.6)", "shareable": true, "notes": "Richiede di completare più ali. Ricompense: Sword of Serenity, Bonebiter, Black Menace, Orb of Lorica."},
+    {"name": "Into the Scarlet Monastery", "level": 34, "requires": 34, "faction": "Horde", "giver": "Varimathras, Undercity (56.6, 92.6)", "shareable": true, "notes": "Richiede di completare più ali. Ricompense: Sword of Omen, Prophetic Cane, Dragon's Blood Necklace."}
+  ]
+}

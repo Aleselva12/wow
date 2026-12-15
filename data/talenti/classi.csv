@@ -1,0 +1,468 @@
+classe,albero,talento,ranghi,requisito
+Warrior,Arms,Improved Heroic Strike,3,—
+Warrior,Arms,Deflection,5,—
+Warrior,Arms,Improved Rend,3,—
+Warrior,Arms,Improved Charge,2,5 punti in Arms
+Warrior,Arms,Improved Tactical Mastery,3,5 punti in Arms
+Warrior,Arms,Improved Overpower,2,5 punti in Arms
+Warrior,Arms,Anger Management,1,10 punti in Arms; Improved Tactical Mastery al rango 3
+Warrior,Arms,Deep Wounds,3,10 punti in Arms; Improved Rend al rango 3
+Warrior,Arms,Spearing Strike,1,15 punti in Arms
+Warrior,Arms,Two-Handed Weapon Specialization,3,15 punti in Arms
+Warrior,Arms,Impale,2,15 punti in Arms; Deep Wounds al rango 3
+Warrior,Arms,Bloodthrill,2,20 punti in Arms
+Warrior,Arms,Sweeping Strikes,1,20 punti in Arms
+Warrior,Arms,Weaponmaster,5,20 punti in Arms
+Warrior,Arms,Improved Slam,2,25 punti in Arms
+Warrior,Arms,Improved Hamstring,3,25 punti in Arms
+Warrior,Arms,Mortal Strike,1,30 punti in Arms; Sweeping Strikes al rango 1
+Warrior,Fury,Booming Voice,5,—
+Warrior,Fury,Cruelty,5,—
+Warrior,Fury,Lingering Rage,5,—
+Warrior,Fury,Unbridled Wrath,5,—
+Warrior,Fury,Furious Precision,3,—
+Warrior,Fury,Piercing Howl,1,—
+Warrior,Fury,Blood Craze,3,—
+Warrior,Fury,Enrage,5,—
+Warrior,Fury,Dual Wield Specialization,5,—
+Warrior,Fury,Reckless Swings,1,—
+Warrior,Fury,Improved Execute,2,—
+Warrior,Fury,Improved Berserker Rage,2,—
+Warrior,Fury,Death Wish,1,—
+Warrior,Fury,Gore Drinker,2,Blood Craze
+Warrior,Fury,Improved Intercept,2,—
+Warrior,Fury,Improved Whirlwind,2,—
+Warrior,Fury,Flurry,5,—
+Warrior,Fury,Bloodthirst,1,Death Wish
+Warrior,Protection,Improved Bloodrage,2,—
+Warrior,Protection,Shield Specialization,5,—
+Warrior,Protection,Iron Will,5,—
+Warrior,Protection,Anticipation,5,—
+Warrior,Protection,Improved Revenge,3,—
+Warrior,Protection,Improved Thunder Clap,3,—
+Warrior,Protection,Last Stand,1,—
+Warrior,Protection,Master of Defense,2,Shield Specialization
+Warrior,Protection,Improved Disarm,3,—
+Warrior,Protection,Defiance,3,—
+Warrior,Protection,Improved Sunder Armor,3,—
+Warrior,Protection,Vanguard,1,—
+Warrior,Protection,Improved Shield Bash,2,—
+Warrior,Protection,Improved Shield Wall,2,—
+Warrior,Protection,Concussion Blow,1,—
+Warrior,Protection,Focused Rage,3,—
+Warrior,Protection,Bastion,5,—
+Warrior,Protection,Shield Slam,1,Concussion Blow
+Paladin,Holy,Spiritual Focus,5,—
+Paladin,Holy,Divine Strength,5,—
+Paladin,Holy,Healing Light,3,—
+Paladin,Holy,Reverence,2,—
+Paladin,Holy,Improved Seals,5,—
+Paladin,Holy,Purifying Power,2,—
+Paladin,Holy,Divine Favor,1,—
+Paladin,Holy,Illumination,5,Reverence
+Paladin,Holy,Holy Conduit,2,—
+Paladin,Holy,Divine Precision,2,Holy Shock
+Paladin,Holy,Infusion of Light,2,—
+Paladin,Holy,Oath of Light,1,—
+Paladin,Holy,Consecrated Ground,2,—
+Paladin,Holy,Holy Shock,1,—
+Paladin,Holy,Boundless Light,2,Holy Shock
+Paladin,Holy,Holy Power,5,—
+Paladin,Holy,Light's Vigil,1,Holy Shock
+Paladin,Protection,Divine Intellect,5,—
+Paladin,Protection,Redoubt,5,—
+Paladin,Protection,Precision,3,—
+Paladin,Protection,Guardian's Favor,2,—
+Paladin,Protection,Sacred Duty,2,—
+Paladin,Protection,Templar's Bulwark,1,—
+Paladin,Protection,Improved Hammer of Justice,3,—
+Paladin,Protection,Shield Specialization,2,Redoubt
+Paladin,Protection,Toughness,5,—
+Paladin,Protection,Swift Judgement,1,Templar's Bulwark
+Paladin,Protection,Improved Righteous Fury,3,—
+Paladin,Protection,Anticipation,5,—
+Paladin,Protection,Stoicism,2,—
+Paladin,Protection,Holy Shield,1,—
+Paladin,Protection,Reckoning,5,—
+Paladin,Protection,Iron Creed,5,—
+Paladin,Protection,Shieldsworn,1,Holy Shield
+Paladin,Retribution,Deflection,5,—
+Paladin,Retribution,Benediction,5,—
+Paladin,Retribution,Improved Judgement,2,—
+Paladin,Retribution,Conviction,5,—
+Paladin,Retribution,Sanctified Judgment,3,—
+Paladin,Retribution,Vindication,3,—
+Paladin,Retribution,Unyielding Faith,2,—
+Paladin,Retribution,Seal of Command,1,—
+Paladin,Retribution,Pursuit of Justice,2,—
+Paladin,Retribution,Eye for an Eye,2,—
+Paladin,Retribution,Sacred Arbiter,1,—
+Paladin,Retribution,Two-Handed Weapon Specialization,3,—
+Paladin,Retribution,Turn Evil,1,—
+Paladin,Retribution,Repentance,1,—
+Paladin,Retribution,Vengeance,3,Seal of Command
+Paladin,Retribution,Champion of the Light,5,—
+Paladin,Retribution,Unsealed Wrath,1,Repentance
+Hunter,Beast Mastery,Deadly Aspects,5,—
+Hunter,Beast Mastery,Endurance Training,5,—
+Hunter,Beast Mastery,Focused Fire,2,—
+Hunter,Beast Mastery,Improved Aspect of the Monkey,3,—
+Hunter,Beast Mastery,Improved Revive Pet,2,—
+Hunter,Beast Mastery,Pathfinding,2,—
+Hunter,Beast Mastery,Bestial Swiftness,1,—
+Hunter,Beast Mastery,Unleashed Fury,5,—
+Hunter,Beast Mastery,Improved Mend Pet,2,—
+Hunter,Beast Mastery,Ferocity,5,—
+Hunter,Beast Mastery,Summon Hawk,1,—
+Hunter,Beast Mastery,Spirit Bond,2,—
+Hunter,Beast Mastery,Intimidation,1,Bestial Swiftness
+Hunter,Beast Mastery,Bestial Discipline,2,—
+Hunter,Beast Mastery,Frenzy,5,Ferocity
+Hunter,Beast Mastery,Bestial Wrath,1,Intimidation
+Hunter,Marksmanship,Hawk Eye,3,—
+Hunter,Marksmanship,Improved Concussive Shot,5,—
+Hunter,Marksmanship,Lethal Attacks,5,—
+Hunter,Marksmanship,Improved Stings,3,—
+Hunter,Marksmanship,Efficiency,5,—
+Hunter,Marksmanship,Careful Aim,5,—
+Hunter,Marksmanship,Rapid Killing,2,—
+Hunter,Marksmanship,Improved Arcane Shot,5,—
+Hunter,Marksmanship,Lone Wolf,1,—
+Hunter,Marksmanship,Trueshot Aura,1,—
+Hunter,Marksmanship,Mortal Shots,5,Careful Aim
+Hunter,Marksmanship,Rapid Recuperation,2,Rapid Killing
+Hunter,Marksmanship,Barrage,3,—
+Hunter,Marksmanship,Scatter Shot,1,—
+Hunter,Marksmanship,Ranged Weapon Specialization,5,—
+Hunter,Marksmanship,Sniper Shot,1,Trueshot Aura
+Hunter,Survival,Improved Tracking,5,—
+Hunter,Survival,Deflection,5,—
+Hunter,Survival,Entrapment,5,—
+Hunter,Survival,Savage Strikes,2,—
+Hunter,Survival,Survivalist,5,—
+Hunter,Survival,Improved Wing Clip,3,—
+Hunter,Survival,Clever Traps,2,—
+Hunter,Survival,Surefooted,3,—
+Hunter,Survival,Deterrence,1,—
+Hunter,Survival,Survival Tactics,2,—
+Hunter,Survival,Predator's Edge,5,—
+Hunter,Survival,Counterattack,1,Deterrence
+Hunter,Survival,Resourcefulness,2,—
+Hunter,Survival,Expose Prey,2,—
+Hunter,Survival,Survivalist's Discipline,2,—
+Hunter,Survival,Strider Kick,1,—
+Hunter,Survival,Lightning Reflexes,5,—
+Hunter,Survival,Lacerating Strikes,1,Expose Prey
+Rogue,Assassination,Improved Gouge,3,—
+Rogue,Assassination,Remorseless Attacks,2,—
+Rogue,Assassination,Malice,5,—
+Rogue,Assassination,Ruthlessness,3,—
+Rogue,Assassination,Improved Expose Armor,2,—
+Rogue,Assassination,Improved Slice and Dice,3,—
+Rogue,Assassination,Vigor,2,—
+Rogue,Assassination,Blood Splatter,1,—
+Rogue,Assassination,Lethality,2,Malice
+Rogue,Assassination,Vile Poisons,5,—
+Rogue,Assassination,Cold Blood,1,—
+Rogue,Assassination,Improved Poisons,5,—
+Rogue,Assassination,Relentless Strikes,5,—
+Rogue,Assassination,Venom,1,—
+Rogue,Assassination,Improved Kidney Shot,2,—
+Rogue,Assassination,Seal Fate,3,—
+Rogue,Assassination,Mutilate,1,Venom
+Rogue,Combat,Coup de Grace,3,—
+Rogue,Combat,Efficient Strikes,2,—
+Rogue,Combat,Lightning Reflexes,5,—
+Rogue,Combat,Puncturing Wounds,3,—
+Rogue,Combat,Deflection,3,—
+Rogue,Combat,Precision,3,—
+Rogue,Combat,Improved Sprint,2,—
+Rogue,Combat,Endurance,2,—
+Rogue,Combat,Riposte,1,Deflection
+Rogue,Combat,Composure,2,—
+Rogue,Combat,Improved Kick,2,—
+Rogue,Combat,Flawless Execution,1,—
+Rogue,Combat,Weapon Expertise,2,Precision
+Rogue,Combat,Aggression,3,—
+Rogue,Combat,Dual Wield Specialization,2,—
+Rogue,Combat,Blade Flurry,1,—
+Rogue,Combat,Hack and Slash,5,—
+Rogue,Combat,Flash of Steel,5,—
+Rogue,Combat,Adrenaline Rush,1,—
+Rogue,Subtlety,Setup,3,—
+Rogue,Subtlety,Master of Deception,3,—
+Rogue,Subtlety,Opportunity,5,—
+Rogue,Subtlety,Dirty Deeds,2,—
+Rogue,Subtlety,Camouflage,3,—
+Rogue,Subtlety,Improved Ambush,3,—
+Rogue,Subtlety,Dirty Tricks,2,—
+Rogue,Subtlety,Initiative,3,—
+Rogue,Subtlety,Premeditation,1,—
+Rogue,Subtlety,Serrated Blades,3,—
+Rogue,Subtlety,Elusiveness,2,—
+Rogue,Subtlety,Ghostly Strike,1,—
+Rogue,Subtlety,Quick Getaway,2,Dirty Tricks
+Rogue,Subtlety,Heightened Senses,2,—
+Rogue,Subtlety,Preparation,1,—
+Rogue,Subtlety,Hemorrhage,1,Serrated Blades
+Rogue,Subtlety,Boot Knife,5,—
+Rogue,Subtlety,Death Mark,1,Preparation
+Priest,Discipline,Power in Light,5,—
+Priest,Discipline,Wand Specialization,2,—
+Priest,Discipline,Twin Disciplines,5,—
+Priest,Discipline,Silent Resolve,3,—
+Priest,Discipline,Holy Precision,3,—
+Priest,Discipline,Mental Strength,5,—
+Priest,Discipline,Martyrdom,2,—
+Priest,Discipline,Mental Agility,3,—
+Priest,Discipline,Inner Focus,1,—
+Priest,Discipline,Improved Power Word: Shield,3,—
+Priest,Discipline,Meditation,3,—
+Priest,Discipline,Improved Inner Fire,3,—
+Priest,Discipline,Improved Mana Burn,2,—
+Priest,Discipline,Soul Warding,1,Improved Power Word: Shield
+Priest,Discipline,Penance,1,—
+Priest,Discipline,Renewed Hope,5,Soul Warding
+Priest,Discipline,Divine Aegis,3,—
+Priest,Discipline,Power Infusion,1,Penance
+Priest,Holy,Twilight Focus,3,—
+Priest,Holy,Improved Renew,3,—
+Priest,Holy,Holy Specialization,5,—
+Priest,Holy,Spell Warding,5,—
+Priest,Holy,Divine Fury,5,—
+Priest,Holy,Holy Nova,1,—
+Priest,Holy,Blessed Recovery,3,—
+Priest,Holy,Inspiration,3,—
+Priest,Holy,Holy Reach,2,—
+Priest,Holy,Improved Healing,3,—
+Priest,Holy,Searing Light (Classic),2,Divine Fury
+Priest,Holy,Holy Binding,1,—
+Priest,Holy,Litany of Light,2,—
+Priest,Holy,Spirit of Redemption,1,—
+Priest,Holy,Spiritual Guidance,5,—
+Priest,Holy,Spiritual Healing,3,—
+Priest,Holy,Prayer of Mending,1,Spirit of Redemption
+Priest,Shadow,Shadow Focus,5,—
+Priest,Shadow,Blackout,5,—
+Priest,Shadow,Spirit Tap,5,—
+Priest,Shadow,Improved Mind Blast,5,—
+Priest,Shadow,Improved Shadow Word: Pain,2,—
+Priest,Shadow,Shadow Reach,2,—
+Priest,Shadow,Improved Psychic Scream,2,Blackout
+Priest,Shadow,Mind Flay,1,—
+Priest,Shadow,Improved Mind Flay,2,Mind Flay
+Priest,Shadow,Dark Inspiration,5,—
+Priest,Shadow,Vampiric Embrace,1,—
+Priest,Shadow,Shadow Weaving,3,—
+Priest,Shadow,Silence,1,—
+Priest,Shadow,Devouring Contagion,2,—
+Priest,Shadow,Early Demise,2,—
+Priest,Shadow,Darkness,5,—
+Priest,Shadow,Shadowform,1,Vampiric Embrace
+Mage,Arcane,Wand Specialization,2,—
+Mage,Arcane,Improved Channeling,3,—
+Mage,Arcane,Arcane Resilience,3,—
+Mage,Arcane,Arcane Subtlety,2,—
+Mage,Arcane,Magic Absorption,2,—
+Mage,Arcane,Arcane Concentration,5,—
+Mage,Arcane,Missile Barrage,2,—
+Mage,Arcane,Arcane Geometry,2,—
+Mage,Arcane,Arcane Impact,3,—
+Mage,Arcane,Arcane Blast,1,—
+Mage,Arcane,Arcane Shielding,2,—
+Mage,Arcane,Improved Counterspell,2,—
+Mage,Arcane,Arcane Meditation,3,Arcane Concentration
+Mage,Arcane,Arcane Wrath,1,Arcane Blast
+Mage,Arcane,Presence of Mind,1,—
+Mage,Arcane,Arcane Mind,5,—
+Mage,Arcane,Arcane Instability,3,—
+Mage,Arcane,Arcane Power,1,Presence of Mind
+Mage,Fire,Incineration,5,—
+Mage,Fire,Accelerant,5,—
+Mage,Fire,Ignite,5,—
+Mage,Fire,Flame Throwing,2,—
+Mage,Fire,Impact,3,—
+Mage,Fire,Burning Soul,3,—
+Mage,Fire,Improved Flamestrike,3,—
+Mage,Fire,Pyroblast,1,—
+Mage,Fire,Improved Fire Blast,2,—
+Mage,Fire,Improved Scorch,3,—
+Mage,Fire,Improved Fire Ward,2,—
+Mage,Fire,Heating Up,1,Pyroblast
+Mage,Fire,Master of Elements,3,—
+Mage,Fire,Critical Mass,3,—
+Mage,Fire,Blast Wave,1,—
+Mage,Fire,Fire Power,3,—
+Mage,Fire,Combustion,1,Critical Mass
+Mage,Frost,Frost Warding,2,—
+Mage,Frost,Improved Frostbolt,5,—
+Mage,Frost,Precision,3,—
+Mage,Frost,Ice Shards,5,—
+Mage,Frost,Frostbite,3,—
+Mage,Frost,Improved Frost Nova,2,—
+Mage,Frost,Permafrost,3,—
+Mage,Frost,Frost Channeling,3,—
+Mage,Frost,Improved Blizzard,3,—
+Mage,Frost,Ice Lance,1,—
+Mage,Frost,Arctic Reach,2,—
+Mage,Frost,Ice Block,1,—
+Mage,Frost,Shatter,3,—
+Mage,Frost,Improved Cone of Cold,3,—
+Mage,Frost,Cold Snap,1,—
+Mage,Frost,Fingers of Frost,2,Ice Lance
+Mage,Frost,Winter's Chill,5,—
+Mage,Frost,Ice Barrier,1,Cold Snap
+Shaman,Elemental,Convection,5,—
+Shaman,Elemental,Concussion,5,—
+Shaman,Elemental,Elemental Devastation,3,—
+Shaman,Elemental,Reverberation,5,—
+Shaman,Elemental,Elemental Alacrity,3,—
+Shaman,Elemental,Call of Flame,3,—
+Shaman,Elemental,Elemental Focus,1,—
+Shaman,Elemental,Elemental Warding,3,—
+Shaman,Elemental,Trial by Fire,2,—
+Shaman,Elemental,Eye of the Storm,3,—
+Shaman,Elemental,Earthbound,1,—
+Shaman,Elemental,Elemental Reach,2,—
+Shaman,Elemental,Call of Thunder,1,—
+Shaman,Elemental,Lightning Overload,2,Elemental Alacrity
+Shaman,Elemental,Elemental Fury,5,Lightning Overload
+Shaman,Elemental,Lightning Mastery,1,Call of Thunder
+Shaman,Enhancement,Earth's Grasp,2,—
+Shaman,Enhancement,Thundering Strikes,5,—
+Shaman,Enhancement,Ancestral Knowledge,5,—
+Shaman,Enhancement,Guardian Totems,2,—
+Shaman,Enhancement,Mental Dexterity,3,—
+Shaman,Enhancement,Improved Lightning Shield,3,—
+Shaman,Enhancement,Elemental Weapons,3,—
+Shaman,Enhancement,Shamanistic Focus,1,—
+Shaman,Enhancement,Anticipation,3,—
+Shaman,Enhancement,Toughness,5,—
+Shaman,Enhancement,Flurry,5,Mental Dexterity
+Shaman,Enhancement,Stormstrike,1,—
+Shaman,Enhancement,Improved Ghost Wolf,2,—
+Shaman,Enhancement,Spirit Weapons,1,—
+Shaman,Enhancement,Mental Quickness,2,—
+Shaman,Enhancement,Improved Stormstrike,2,Stormstrike
+Shaman,Enhancement,Maelstrom Weapon,5,—
+Shaman,Enhancement,Rage of the Farseer,1,Mental Quickness
+Shaman,Restoration,Improved Healing Wave,5,—
+Shaman,Restoration,Tidal Focus,5,—
+Shaman,Restoration,Mindfulness,3,—
+Shaman,Restoration,Natural Grace,3,—
+Shaman,Restoration,Totemic Focus,5,—
+Shaman,Restoration,Improved Reincarnation,2,—
+Shaman,Restoration,Ancestral Healing,3,—
+Shaman,Restoration,Healing Focus,3,—
+Shaman,Restoration,Water Shield,1,—
+Shaman,Restoration,Tidal Mastery,5,—
+Shaman,Restoration,Restorative Totems,5,—
+Shaman,Restoration,Mana Tide Totem,1,—
+Shaman,Restoration,Healing Way,3,—
+Shaman,Restoration,Nature's Swiftness,1,—
+Shaman,Restoration,Purification,5,—
+Shaman,Restoration,Riptide,1,Healing Way
+Warlock,Affliction,Improved Life Tap,2,—
+Warlock,Affliction,Suppression,5,—
+Warlock,Affliction,Improved Corruption,5,—
+Warlock,Affliction,Grim Reach,5,—
+Warlock,Affliction,Soul Harvest,2,—
+Warlock,Affliction,Improved Drains,3,—
+Warlock,Affliction,Improved Bane of Agony,2,—
+Warlock,Affliction,Fel Concentration,3,—
+Warlock,Affliction,Amplify Curse,1,—
+Warlock,Affliction,Pandemic,3,—
+Warlock,Affliction,Malevolence,5,—
+Warlock,Affliction,Nightfall,2,—
+Warlock,Affliction,Curse of Exhaustion,1,Amplify Curse
+Warlock,Affliction,Siphon Life,1,—
+Warlock,Affliction,Soul Siphon,3,—
+Warlock,Affliction,Shadow Mastery,5,—
+Warlock,Affliction,Wrack,1,Siphon Life
+Warlock,Demonology,Improved Health Funnel,2,—
+Warlock,Demonology,Improved Imp,3,—
+Warlock,Demonology,Demonic Embrace,5,—
+Warlock,Demonology,Unholy Power,5,—
+Warlock,Demonology,Demonic Aegis,2,—
+Warlock,Demonology,Improved Voidwalker,3,—
+Warlock,Demonology,Fel Vitality,3,—
+Warlock,Demonology,Demonic Energies,2,—
+Warlock,Demonology,Improved Sayaad,3,—
+Warlock,Demonology,Demonic Sacrifice,1,—
+Warlock,Demonology,Master Summoner,2,—
+Warlock,Demonology,Decimation,2,—
+Warlock,Demonology,Fel Domination,1,Master Summoner
+Warlock,Demonology,Demonic Brand,3,—
+Warlock,Demonology,Improved Felhunter,3,—
+Warlock,Demonology,Soul Link,1,Demonic Sacrifice
+Warlock,Demonology,Demonic Knowledge,3,—
+Warlock,Demonology,Master Demonologist,5,—
+Warlock,Demonology,Demonic Pact,1,Soul Link
+Warlock,Destruction,Destructive Reach,2,—
+Warlock,Destruction,Improved Shadow Bolt,5,—
+Warlock,Destruction,Bane,5,—
+Warlock,Destruction,Molten Skin,5,—
+Warlock,Destruction,Cataclysm,3,—
+Warlock,Destruction,Aftermath,5,—
+Warlock,Destruction,Ruin,5,—
+Warlock,Destruction,Shadowburn,1,—
+Warlock,Destruction,Intensity,3,—
+Warlock,Destruction,Agonizing Flames,3,—
+Warlock,Destruction,Conflagrate,1,—
+Warlock,Destruction,Pyroclasm,2,Intensity
+Warlock,Destruction,Bane of Havoc,1,—
+Warlock,Destruction,Fire and Brimstone,3,Conflagrate
+Warlock,Destruction,Shadow and Flame,5,—
+Warlock,Destruction,Incinerate,1,Bane of Havoc
+Druid,Balance,Starlight Wrath,5,—
+Druid,Balance,Genesis,5,—
+Druid,Balance,Moonglow,3,—
+Druid,Balance,Moon and Stars,2,—
+Druid,Balance,Nature's Majesty,2,—
+Druid,Balance,Nature's Reach,2,—
+Druid,Balance,Improved Entangling Roots,3,—
+Druid,Balance,Nature's Splendor,1,Nature's Majesty
+Druid,Balance,Insect Swarm,1,—
+Druid,Balance,Vengeance,5,Moon and Stars
+Druid,Balance,Improved Starfire,2,—
+Druid,Balance,Overgrowth,2,—
+Druid,Balance,Nature's Grace,1,—
+Druid,Balance,Eclipse,3,—
+Druid,Balance,Dreamstate,5,—
+Druid,Balance,Moonkin Form,1,—
+Druid,Feral Combat,Ferocity,5,—
+Druid,Feral Combat,Furor,5,—
+Druid,Feral Combat,Feral Swiftness,2,—
+Druid,Feral Combat,Feral Instinct,3,—
+Druid,Feral Combat,Brutal Impact,2,—
+Druid,Feral Combat,Thick Hide,3,—
+Druid,Feral Combat,Shredding Attacks,3,—
+Druid,Feral Combat,Savage Fury,2,—
+Druid,Feral Combat,Feral Charge,1,—
+Druid,Feral Combat,Sharpened Claws,2,—
+Druid,Feral Combat,Predatory Strikes,3,—
+Druid,Feral Combat,Lacerate,1,Savage Fury
+Druid,Feral Combat,Predatory Discipline,1,—
+Druid,Feral Combat,Blood Frenzy,2,Sharpened Claws
+Druid,Feral Combat,Leader of the Pack,1,—
+Druid,Feral Combat,Natural Instinct,2,—
+Druid,Feral Combat,Rend and Tear,5,Predatory Strikes
+Druid,Feral Combat,Natural Reaction,5,—
+Druid,Feral Combat,Primal Bite,1,Leader of the Pack
+Druid,Feral Combat,Shifting Power,1,Predatory Discipline
+Druid,Restoration,Nature's Focus,5,—
+Druid,Restoration,Heart of the Wild,5,—
+Druid,Restoration,Naturalist,5,—
+Druid,Restoration,Reflection,3,—
+Druid,Restoration,Natural Shapeshifter,3,—
+Druid,Restoration,Subtlety,3,—
+Druid,Restoration,Gift of Nature,5,—
+Druid,Restoration,Bloom,1,—
+Druid,Restoration,Tranquil Spirit,5,—
+Druid,Restoration,Improved Rejuvenation,3,—
+Druid,Restoration,Swiftmend,1,—
+Druid,Restoration,Nature's Swiftness,1,Naturalist
+Druid,Restoration,Living Spirit,3,—
+Druid,Restoration,Improved Tranquility,2,—
+Druid,Restoration,Improved Regrowth,5,Improved Rejuvenation
+Druid,Restoration,Wild Growth,1,Living Spirit
